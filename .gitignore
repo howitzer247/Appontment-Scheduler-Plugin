@@ -1,0 +1,44 @@
+# WordPress
+wp-config.php
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/backup-db/
+*.log
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE / Editor
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.project
+.settings/
+
+# Node / Build tools (if added later)
+node_modules/
+npm-debug.log
+yarn-error.log
+.env
+.env.local
+dist/
+build/
+
+# PHP
+*.phar
+
+# Zip releases (keep source, not builds)
+*.zip
+
+# Composer (if added later)
+vendor/
+composer.lock
